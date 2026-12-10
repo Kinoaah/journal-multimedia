@@ -7,7 +7,7 @@ Une voiture qui roule sur une route avec du vent, pluie etc... :
 
 ## Le film
 
-(03-production/vignette.png)](03-production/liberte.mp4)
+[![](03-production/vignette.png)](03-production/liberte.mp4)
 
 
 
