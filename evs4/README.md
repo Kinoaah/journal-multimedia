@@ -1,4 +1,4 @@
-# EVS 4 — Liberté
+# EVS 4 : Liberté
 
 Essai audiovisuel (projet intégrateur), réalisé en solo.
 
