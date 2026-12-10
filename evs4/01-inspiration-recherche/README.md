@@ -46,4 +46,6 @@ Ici l'IA m'a surtout aider à faire des model 3d-2d. C'est-à-dire les model pou
 
 **Ce que j'ai fait moi-même :** choisir le thème et le style, assembler la scène dans Blender, faire le rendu de l'animation, choisir et télécharger les sons, enregistrer ma voix off, monter le tout dans un second fichier Blender et préparer ce dossier.
 
-**Regard critique :** le premier export n'a pas produit de fichier MP4, parce que le script ne réglait pas bien la sortie vidéo avec ma version de Blender. J'ai dû vérifier les réglages moi-même et faire corriger le script. L'IA m'avait aussi proposé au départ une durée trop courte par rapport à la consigne, donc j'ai dû relire le document du cours pour la corriger.
+**Problème rencontrée :** le premier export n'a pas produit de fichier MP4, parce que le script ne réglait pas bien la sortie vidéo avec ma version de Blender. J'ai dû vérifier les réglages moi-même et faire corriger le script. L'IA m'avait aussi proposé au départ une durée trop courte par rapport à la consigne, donc j'ai dû relire le document du cours pour la corriger.
+
+** M'a aussi aider comment bien organiser mon GitHup pour être mieux présentable.
