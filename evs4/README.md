@@ -2,8 +2,8 @@
 
 Essai audiovisuel (projet intégrateur), réalisé en solo.
 
-**Phrase de présentation** *(à reformuler avec tes mots)* :
-« Mon essai montre qu'on devient libre quand on arrête de demander la permission et qu'on se sent bien là où on est. »
+Une voiture qui roule sur une route avec du vent, pluie etc... :
+Mon essai montre qu'on devient libre quand on arrête de demander la permission et qu'on se sent bien là où on est. 
 
 ## Le film
 
