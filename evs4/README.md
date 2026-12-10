@@ -3,13 +3,13 @@
 Essai audiovisuel (projet intégrateur), réalisé en solo.
 
 Une voiture qui roule sur une route avec du vent, pluie etc... :
-Mon essai montre qu'on devient libre quand on arrête de demander la permission et qu'on se sent bien là où on est. 
+## Mon essai montre qu'on devient libre quand on arrête de demander la permission et qu'on se sent bien là où on est. 
 
 ## Le film
 
-[![Clique sur la vignette pour voir le film](03-production/vignette.png)](03-production/liberte.mp4)
+(03-production/vignette.png)](03-production/liberte.mp4)
 
-*(clique sur la vignette pour lire la vidéo)*
+
 
 Durée : environ 1 min 10 — 1920 × 1080, 24 images/s.
 
